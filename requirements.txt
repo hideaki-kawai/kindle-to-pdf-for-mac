@@ -1,0 +1,10 @@
+# Kindle to PDF Converter (Kindle for Mac App Version)
+
+# Image to PDF conversion (lossless)
+img2pdf>=0.4.4
+
+# Image processing
+Pillow>=10.0.0
+
+# PDF metadata editing
+PyPDF2>=3.0.0
